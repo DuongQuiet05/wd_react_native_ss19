@@ -1,0 +1,18 @@
+
+// cho đăng kí
+{
+  "firstName": "Lê Khánh",
+  "lastName": "Dương",
+  "email": "lekhanhduong@gmail.com",
+  "phoneNumber": "0869257506",
+  "password": "duong123",
+  "deviceId": "4C4C4544-0035-5110-804D-C8C04F534433"
+}
+
+// đăng nhập
+{
+  "phoneNumber": "0869257506",
+  "password": "duong123",
+  "deviceId": "4C4C4544-0035-5110-804D-C8C04F534433",
+  "isRemembered": true
+}
